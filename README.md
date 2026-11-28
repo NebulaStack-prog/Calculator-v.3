@@ -43,9 +43,9 @@ The third generation of the NESTIMS desktop calculator combines scientific calcu
 
 ## 📦 Installation
 
-- Download EXE from Releases: [more...](https://github.com/NebulaStack-prog/Calculator-v.3/releases/tag/v1.0)
+- Download the Windows executable from Releases: [more...](https://github.com/NebulaStack-prog/Calculator-v.3/releases/tag/v1.0)
 
-- Or run with Python: [more...](Calculator_v.3.py)
+- Or run with Python original source code: [more...](Calculator_v.3.py)
 
 ## 📄 Documentation
 
